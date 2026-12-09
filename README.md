@@ -70,8 +70,8 @@ dotnet run
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
-- Official documentation: [Blazor Diagram grouping documentation](https://blazor.syncfusion.com/documentation/diagram/group)
-- Online demo: [Blazor Diagram example](https://blazor.syncfusion.com/demos/diagramcomponent/flowchart?theme=fluent)
+- Official documentation: [Blazor Diagram grouping documentation](https://help.syncfusion.com/diagram-sdk/blazor/group)
+- Online demo: [Blazor Diagram example](https://blazor.syncfusion.com/demos/diagram/flowchart)
 
 ## License
 
